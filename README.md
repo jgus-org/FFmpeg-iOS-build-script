@@ -7,7 +7,7 @@ This is a shell script to build FFmpeg libraries for iOS and tvOS apps.
 
 Tested with:
 
-* FFmpeg 3.2
+* FFmpeg 3.2 (iOS), FFmpeg 3.1.1 (tvOS)
 * Xcode 8
 
 ## Requirements
